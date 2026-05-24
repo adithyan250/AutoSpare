@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #3f3f46;
+  --color-secondary: #94a3b8;
+
+  /* Overwrite Indigo and Cyan color families to shift accents to premium dark grey & silver */
+  --color-indigo-50: #f4f4f5;
+  --color-indigo-100: #e4e4e7;
+  --color-indigo-200: #d4d4d8;
+  --color-indigo-300: #a1a1aa;
+  --color-indigo-400: #71717a; /* sleek dark steel */
+  --color-indigo-500: #52525b; /* dark charcoal */
+  --color-indigo-600: #3f3f46; /* graphite grey */
+  --color-indigo-700: #27272a; /* deep charcoal */
+  --color-indigo-800: #18181b;
+  --color-indigo-900: #09090b;
+  --color-indigo-950: #040405;
+
+  --color-cyan-400: #e4e4e7; /* light silver */
+  --color-cyan-500: #cbd5e1;
+  --color-cyan-600: #94a3b8;
+
+  /* Overwrite Slate palette for a darker, more premium pitch-dark experience */
+  --color-slate-950: #02040a; /* Deepest black background */
+  --color-slate-900: #050814; /* Pitch-black dashboard container inputs */
+  --color-slate-800: #0a0f1d; /* Component cards and containers */
+  --color-slate-700: #1e293b; /* Subtle dark borders */
+  --color-slate-600: #334155;
+  --color-slate-500: #475569;
+  --color-slate-400: #94a3b8;
+  --color-slate-300: #cbd5e1;
+  --color-slate-200: #e2e8f0;
+  --color-slate-100: #f1f5f9;
+  --color-slate-50: #f8fafc;
+}
+
+body {
+  @apply bg-slate-950 text-slate-50 antialiased;
+}
+
+/* Custom scrollbar for webkit */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #02040a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
